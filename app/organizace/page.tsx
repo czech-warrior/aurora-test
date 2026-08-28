@@ -1,0 +1,2 @@
+import Shell from '../../components/Shell';
+export default function Org(){return <Shell title="Organizace"><div className="hero wikiHero"><div className="eyebrow">FAKCE A SPOLEČNOST</div><h1>Organizace</h1><p>Řády, cechy, armády, tajné společnosti, výzkumné spolky a další mocenské skupiny Aurory.</p></div><article className="article"><h2>Co bude databáze obsahovat</h2><p>U každé organizace můžeme držet znak, vedení, historii, ideologii, spojence, nepřátele, území, hodnosti a D&D 5e využití.</p></article></Shell>}

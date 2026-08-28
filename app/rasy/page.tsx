@@ -1,0 +1,4 @@
+import Link from 'next/link';
+import Shell from '../../components/Shell';
+import { races } from '../../lib/wiki';
+export default function Rasy(){return <Shell title="Rasy a národy"><div className="hero wikiHero"><div className="eyebrow">RASY • NÁRODY • KULTURY</div><h1>Rasy Aurory</h1><p>Aktuální základní seznam ras. Každá rasa může mít vlastní historii, kulturu, území, jazyky, náboženství a D&D 5e adaptaci.</p></div><section className="section"><div className="raceGrid">{races.map((r,i)=><Link href={`/rasy/${r.slug}`} className="card race" style={{['--race' as string]:r.accent}} key={r.slug}><div className="raceTop"><h3>{r.name}</h3><span className="raceNum">{String(i+1).padStart(2,'0')}</span></div><p>{r.short}</p>{r.tags.map(t=><span className="tag" key={t}>{t}</span>)}</Link>)}</div></section></Shell>}
